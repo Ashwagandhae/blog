@@ -22,6 +22,11 @@
     left="https://www.romanreddick.com/"
     right="https://jalenvuong.github.io/">Gimkit Webring</Webring
   >
+  <Webring
+    left="https://henryblankenship25.github.io/"
+    right="https://henryblankenship25.github.io/"
+    >Diet Coke Tower Webring</Webring
+  >
 </div>
 
 <style>

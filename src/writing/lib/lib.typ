@@ -1,4 +1,3 @@
-
 // embedded components
 #let embed(tag, body: none, attrs: (:)) = {
   let json-attrs = (:)
