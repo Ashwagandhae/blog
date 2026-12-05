@@ -179,7 +179,7 @@ To help look for patterns, I used a quick python script to create a graph of the
   )
 ]
 
-This graph helped me realize was that *lower-place digits have the largest impact on the digit-power-sum* because they are powered to the highest number. In the graph, we can see distinct groups of 10 numbers, each abruptly ending with a jump downwards when the 9 digit turns into a 0. We can explain these groups by remembering the digit-power-sum formula; the last digit will always be powered to the highest power, so it has the biggest impact.
+This graph helped me realize that *lower-place digits have the largest impact on the digit-power-sum* because they are powered to the highest number. In the graph, we can see distinct groups of 10 numbers, each abruptly ending with a jump downwards when the 9 digit turns into a 0. We can explain these groups by remembering the digit-power-sum formula; the last digit will always be powered to the highest power, so it has the biggest impact.
 
 Because lower-place digits have the biggest impact, I decided to see how isolating numbers ending in the same digit—for example, digit 8—would look.
 
