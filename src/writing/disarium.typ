@@ -9,7 +9,7 @@
   tags: ("rust", "multithread", "benchmark"),
 )
 
-A disarium numbers is an integer where the sum of the digits powered to their position in the number equals the original number. For example, 135 is a disarium number, because $1^1 + 3^2 + 5^3 = 135$.
+A disarium number is an integer where the sum of the digits powered to their position in the number equals the original number. For example, 135 is a disarium number, because $1^1 + 3^2 + 5^3 = 135$.
 
 As a way to learn more about benchmarking and writing code that go fast, I wrote a #link("https://github.com/Ashwagandhae/disarium/")[Rust program] to find all the disarium numbers as quickly as possible. I got the program to check all 18446744073709551616 `u64`s in just over 12 seconds on my MacBook Pro M4.
 
