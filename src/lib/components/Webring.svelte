@@ -6,17 +6,21 @@
     children,
     left,
     right,
-  }: { children: Snippet; left: string; right: string } = $props();
+  }: { children: Snippet; left?: string; right?: string } = $props();
 </script>
 
 <div class="webring">
-  <a class="webring-link" href={left} aria-label="Left link">
-    <InlineIcon name="triangleLeft" />
-  </a>
+  {#if left != null}
+    <a class="webring-link" href={left} aria-label="Left link">
+      <InlineIcon name="triangleLeft" />
+    </a>
+  {/if}
   <div>{@render children()}</div>
-  <a class="webring-link" href={right} aria-label="Right link">
-    <InlineIcon name="triangleRight" />
-  </a>
+  {#if right != null}
+    <a class="webring-link" href={right} aria-label="Right link">
+      <InlineIcon name="triangleRight" />
+    </a>
+  {/if}
 </div>
 
 <style>

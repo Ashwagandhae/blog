@@ -27,6 +27,7 @@
     right="https://henryblankenship25.github.io/"
     >Diet Coke Tower Webring</Webring
   >
+  <Webring right="https://abhamra.com">Dependently-typed Webring</Webring>
 </div>
 
 <style>
