@@ -23,7 +23,7 @@
     right="https://jalenvuong.github.io/">Gimkit Webring</Webring
   >
   <Webring
-    left="https://henryblankenship25.github.io/"
+    left="https://nathandonagi.github.io/"
     right="https://henryblankenship25.github.io/"
     >Diet Coke Tower Webring</Webring
   >
